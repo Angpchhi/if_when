@@ -62,7 +62,14 @@ fun Variant9Screen(modifier: Modifier = Modifier) {
         Spacer(modifier = Modifier.height(16.dp))
 
         Button(
-            onClick = {},
+            onClick = {
+                val text = input
+                result = when {
+                    text[0] in '0'..'9' -> "Это цифра!"
+                    text[0] in "&#<" -> "Это спец символ!"
+                    else -> "Непредусмотренный вариант!"
+                }
+            },
             modifier = Modifier.fillMaxWidth()
         ) {
             Text("Проверить")
