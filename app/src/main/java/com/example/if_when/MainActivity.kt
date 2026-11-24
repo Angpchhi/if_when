@@ -65,7 +65,7 @@ fun Variant9Screen(modifier: Modifier = Modifier) {
             onClick = {
                 val text = input
                 result = when {
-                    text.isEmpty() -> "Введите символ" 
+                    text.isEmpty() -> "Введите символ"
                     text.length > 1 -> "Введите ровно один символ"
                     text[0] in '0'..'9' -> "Это цифра!"
                     text[0] in "&#<" -> "Это спец символ!"
